@@ -5,13 +5,6 @@ import asyncio
 
 TOKEN = '8734716898:AAGOuq2N-0P0AOpX215lYetbPp3AcWRIzeI'
 
-# Настройка прокси MTProto
-PROXY = {
-    'scheme': 'mtproto',  # тип прокси
-    'hostname': 'tg.towersflowers.com',
-    'port': 443
-}
-
 bot = Bot(token=TOKEN, proxy=PROXY)
 dp = Dispatcher()
 
